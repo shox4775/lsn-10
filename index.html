@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body class="bg-[#212529]">
+    <div class="flex justify-center mt-[100px]">
+        <img src="img/gif-poke.gif.png" alt="">
+    </div>
+    <div class="max-w-[1300px] mx-auto">
+        <form onsubmit="event.preventDefault()" class="flex gap-[10px] mt-[50px]">
+            <input id="input" class="py-[10px] pl-[10px] bg-white w-[200px] border-[1px] rounded-[10px]" type="text"
+                placeholder="search your pokemon">
+            <select name="" id="filterAll">
+                <option value="soert">sort </option>
+                <option value="az">sort a-z</option>
+                <option value="za">sort z-a</option>
+            </select>
+            <select name="" id="sortBy">
+                <option value="sortkg">sort kg</option>
+                <option value="a-z">sort up</option>
+                <option value="z-a">sort down</option>
+            </select>
+            <button id="btn" class="text-white py-[11px] px-[84px] bg-[#198754] rounded-[10px] ">seach</button>
+        </form>
+        <div id="flex" class="flex justify-between items-center flex-wrap">
+            <!-- <div id="pokemon_card" class="bg-[#FFFF00] rounded-[10px] w-[250px] h-[360px] relative">
+                <div class="bg-red-600 absolute right-0 text-white p-[10px]">001 </div>
+                <center>
+                    <p class="text-[20px] mt-[30px]"></p>
+                    <img class="mt-[26px]" src="" alt="">
+                    <div class="bg-[#C4E4FF] rounded-[20px] py-[10px]  px-[5px]"></div>
+                    <p class="mt-[16px]">Candy count: </p>
+                    <p> kg</p>
+                    <p class="text-[#80007C] text-[14px] "></p>
+                </center>
+            </div> -->
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+
+    
+    <script src="./pokemons.js"></script>
+</body>
+</html>
